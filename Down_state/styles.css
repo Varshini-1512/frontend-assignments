@@ -1,0 +1,39 @@
+body{
+    background-color: rgb(228, 9, 9);
+    margin: 0;
+    min-height: 100vh;      
+    display: flex;
+    flex-direction: column;
+}
+.top-bar{
+    color:red;
+    background-color: white;
+    padding: 10px;
+    padding-left: 100px;
+}
+.logo{
+    padding: 100px;
+    color: white;
+}
+.text{
+    font-size: 50px;
+}
+.text1{
+    font-size: 20px;
+}
+img{
+    float: right;
+    width: 400px;
+}
+.content{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    color: white;
+    gap: 10px;
+    align-items: stretch;
+    margin-top: auto;
+}
+.hedding1,.hedding2,.hedding3{
+    background-color: brown;
+    padding:50px;
+}

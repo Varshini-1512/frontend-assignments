@@ -1,0 +1,31 @@
+.title{
+    padding: 100px;
+    background-color: antiquewhite;
+}
+.button1{
+    padding: 10px;
+    background-color: rgb(47, 47, 235);
+    border-radius: 5px;
+    color: aliceblue;
+}
+.content{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    padding-left: 100px;
+    gap: 10px;
+}
+.button2{
+    padding: 10px;
+    background-color: gray;
+    border-radius: 5px;
+    color: white;
+}
+.hedding1{
+    grid-column: 1/2;
+}
+.hedding2{
+    grid-column: 2/3;
+}
+.company{
+    padding-left: 100px;
+}
